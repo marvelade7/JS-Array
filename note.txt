@@ -1,0 +1,13 @@
+Array
+
+- Strings
+- Numbers
+- Boolean 
+- Objact = {}
+- Student = {}
+- Array []
+
+indexing - numbering - starts from 0
+
+negative indexing
+Array method - push
